@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="A practical guide to the tools that help IT teams build reliable backend services.">
+  <title>Backend Toolkit | IT Field Guide</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #e8eef8;
+      --muted: #9eacc1;
+      --surface: #111b2b;
+      --line: #25334a;
+      --accent: #61e6c2;
+      --blue: #83b7ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #0a111d;
+      color: var(--ink);
+      font: 16px/1.65 "Segoe UI", system-ui, sans-serif;
+    }
+
+    .page {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    header {
+      padding: 34px 0 38px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 12px 0;
+      font-size: clamp(2.4rem, 7vw, 4.7rem);
+      line-height: 1.05;
+      letter-spacing: -0.055em;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .intro {
+      max-width: 690px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 38px 0 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.025em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .icon {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      border: 1px solid #31504f;
+      border-radius: 11px;
+      background: #152b30;
+      color: var(--accent);
+      font-size: 1.15rem;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .examples {
+      margin: 2px 0 0;
+      color: var(--blue);
+      font-size: 0.82rem;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .workflow {
+      margin-top: 30px;
+      padding: 24px;
+      border: 1px solid #31504f;
+      border-radius: 14px;
+      background: linear-gradient(120deg, #13272b, #111b2b 70%);
+    }
+
+    .workflow p {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+
+    .principle {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #203d3d;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: min(100% - 28px, 560px);
+        padding-top: 24px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-heading {
+        display: block;
+      }
+
+      .section-heading p {
+        margin-top: 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="eyebrow">IT field guide · Backend engineering</div>
+      <h1>Good tools make <span>reliable systems.</span></h1>
+      <p class="intro">
+        Backend services depend on more than code. The right tools help teams
+        collaborate, protect data, find failures, and deliver changes safely.
+        Here is what each part of the toolkit contributes.
+      </p>
+    </header>
+
+    <section aria-labelledby="toolkit-title">
+      <div class="section-heading">
+        <h2 id="toolkit-title">The backend toolkit</h2>
+        <p>Tools are examples, not endorsements.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">⌘</div>
+            <div>
+              <h3>Operating system &amp; shell</h3>
+              <div class="examples">Linux · Windows · PowerShell · Bash</div>
+            </div>
+          </div>
+          <p>
+            Runs services and automates everyday work. Knowing the shell helps
+            developers inspect processes, manage files, and diagnose environments.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">✎</div>
+            <div>
+              <h3>Editor &amp; runtime</h3>
+              <div class="examples">VS Code · IntelliJ IDEA · Java · Node.js</div>
+            </div>
+          </div>
+          <p>
+            Editors support navigation, debugging, and refactoring; language
+            runtimes execute the service. Matching local and production versions
+            prevents avoidable surprises.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">⑂</div>
+            <div>
+              <h3>Version control</h3>
+              <div class="examples">Git · GitHub · GitLab</div>
+            </div>
+          </div>
+          <p>
+            Records code history and enables reviews, branches, and collaboration.
+            Small, reviewed changes are easier to understand, test, and roll back.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">⇄</div>
+            <div>
+              <h3>API design &amp; testing</h3>
+              <div class="examples">curl · Postman · OpenAPI</div>
+            </div>
+          </div>
+          <p>
+            Helps teams document endpoints and verify requests, responses, and
+            error cases. Clear API contracts make service integrations dependable.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">▤</div>
+            <div>
+              <h3>Databases &amp; cache</h3>
+              <div class="examples">PostgreSQL · MySQL · Redis</div>
+            </div>
+          </div>
+          <p>
+            Databases persist application state; caches speed up frequent reads.
+            Query tools reveal slow operations and help protect data integrity.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">▣</div>
+            <div>
+              <h3>Containers &amp; orchestration</h3>
+              <div class="examples">Docker · Kubernetes</div>
+            </div>
+          </div>
+          <p>
+            Packages a service with its dependencies and helps run it consistently.
+            Orchestration manages deployment, scaling, and recovery across machines.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">⚙</div>
+            <div>
+              <h3>CI/CD &amp; automated tests</h3>
+              <div class="examples">GitHub Actions · Jenkins · Maven</div>
+            </div>
+          </div>
+          <p>
+            Builds and tests changes automatically, then supports controlled
+            releases. This catches regressions earlier and makes delivery repeatable.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">⌁</div>
+            <div>
+              <h3>Observability &amp; security</h3>
+              <div class="examples">Logs · metrics · traces · scanners</div>
+            </div>
+          </div>
+          <p>
+            Logs, metrics, and traces explain system behavior in production.
+            Security scanners and secret managers reduce exposure and flag risk.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <aside class="workflow" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">Why this matters to a backend developer</h2>
+      <p>
+        A feature is only successful when it works for users and stays healthy
+        in production. These tools connect the whole path: write code, review it,
+        test it, ship it, and understand it when something goes wrong.
+      </p>
+      <span class="principle">Reliable delivery is a team capability</span>
+    </aside>
+
+    <footer>
+      Choose tools that fit the team's needs, security requirements, and existing
+      platform. Learn the workflow behind each tool—not just its buttons.
+    </footer>
+  </main>
+</body>
+</html>
