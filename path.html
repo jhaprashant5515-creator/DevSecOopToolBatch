@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical Java backend learning path for freshers and experienced developers.">
+  <title>Backend Learning Path</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a111d;
+      --card: #111b2b;
+      --line: #25334a;
+      --text: #e8eef8;
+      --muted: #a4b1c5;
+      --accent: #61e6c2;
+      --blue: #83b7ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+    }
+
+    main {
+      width: min(940px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tag {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 10px 0;
+      font-size: clamp(2.2rem, 7vw, 4rem);
+      line-height: 1.08;
+      letter-spacing: -0.05em;
+    }
+
+    header p,
+    .card p,
+    footer {
+      color: var(--muted);
+    }
+
+    header p {
+      max-width: 650px;
+      margin-bottom: 0;
+    }
+
+    .paths {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+
+    .level {
+      margin: 3px 0 18px;
+      color: var(--blue);
+      font-size: 0.88rem;
+    }
+
+    ol {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    li {
+      padding: 0 0 12px 4px;
+    }
+
+    li:last-child {
+      padding-bottom: 0;
+    }
+
+    li strong {
+      display: block;
+    }
+
+    li span {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .project {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .project strong {
+      color: var(--accent);
+    }
+
+    .shared {
+      margin-top: 18px;
+      padding: 18px 22px;
+      border: 1px solid #31504f;
+      border-radius: 14px;
+      background: #13272b;
+    }
+
+    .shared h2 {
+      font-size: 1.1rem;
+    }
+
+    .shared p {
+      margin: 6px 0 0;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 22px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 680px) {
+      main {
+        padding: 28px 0;
+      }
+
+      .paths {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="tag">Java · Backend developer roadmap</div>
+      <h1>Learn the skills.<br>Build the confidence.</h1>
+      <p>
+        Focus on practical skills in order. Understand the fundamentals first,
+        then grow into building, operating, and designing dependable services.
+      </p>
+    </header>
+
+    <section class="paths" aria-label="Learning paths by experience">
+      <article class="card">
+        <h2>Fresher</h2>
+        <div class="level">Build strong fundamentals</div>
+        <ol>
+          <li>
+            <strong>Java foundations</strong>
+            <span>OOP, collections, exceptions, generics, streams, and debugging.</span>
+          </li>
+          <li>
+            <strong>Tools and collaboration</strong>
+            <span>Git, command line, Maven or Gradle, and clear code reviews.</span>
+          </li>
+          <li>
+            <strong>Web and data basics</strong>
+            <span>HTTP, REST, JSON, SQL, database design, and transactions.</span>
+          </li>
+          <li>
+            <strong>Spring Boot</strong>
+            <span>Dependency injection, configuration, validation, and API errors.</span>
+          </li>
+          <li>
+            <strong>Testing and safe coding</strong>
+            <span>JUnit, Mockito, input validation, authentication, and authorization.</span>
+          </li>
+          <li>
+            <strong>Ship a small service</strong>
+            <span>Document an API, use a database, test it, and run it in Docker.</span>
+          </li>
+        </ol>
+        <div class="project">
+          <strong>Project idea:</strong> Build a task or inventory API with
+          authentication, database migrations, tests, and a README.
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>2+ years</h2>
+        <div class="level">Grow beyond implementation</div>
+        <ol>
+          <li>
+            <strong>Production readiness</strong>
+            <span>Logging, metrics, tracing, health checks, and incident debugging.</span>
+          </li>
+          <li>
+            <strong>Performance and data</strong>
+            <span>Query plans, indexing, caching, profiling, and connection pools.</span>
+          </li>
+          <li>
+            <strong>Resilient services</strong>
+            <span>Timeouts, retries, idempotency, queues, and graceful failure.</span>
+          </li>
+          <li>
+            <strong>System design</strong>
+            <span>API boundaries, scaling, consistency, trade-offs, and diagrams.</span>
+          </li>
+          <li>
+            <strong>Delivery and operations</strong>
+            <span>CI/CD, containers, cloud basics, secrets, and rollback strategies.</span>
+          </li>
+          <li>
+            <strong>Technical leadership</strong>
+            <span>Review designs, explain trade-offs, mentor peers, and reduce tech debt.</span>
+          </li>
+        </ol>
+        <div class="project">
+          <strong>Project idea:</strong> Improve a service with load tests,
+          dashboards, caching, and a documented resilience strategy.
+        </div>
+      </article>
+    </section>
+
+    <aside class="shared">
+      <h2>At every level</h2>
+      <p>
+        Practice with real code, read documentation, ask for feedback, and
+        explain why you chose an approach. Learn security and data privacy
+        throughout—not as a last step.
+      </p>
+    </aside>
+
+    <footer>
+      Progress is about applying skills consistently, not collecting tools or
+      memorizing every framework.
+    </footer>
+  </main>
+</body>
+</html>
